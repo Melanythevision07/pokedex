@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poké-OS v1.0 - Melany Caicedo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="window">
+    <div class="title-bar">
+      <span>Poké-OS Research Terminal v1.1 [Pika-Edition]</span>
+      <span>[X]</span>
+    </div>
+
+    <div class="content">
+      <!-- SIDEBAR -->
+      <div class="sidebar">
+        <h2 style="font-size: 18px; margin: 0; color: #000;">Terminal de Melany</h2>
+        
+        <div class="status-box" id="terminal">
+          > System Boot... OK<br>
+          > BIOS v.96... OK<br>
+          > Buscando Pokémon...
+        </div>
+
+        <div style="background: #808080; padding: 1px;">
+          <div style="border: 1px solid #ffffff; padding: 10px; background: #c0c0c0;">
+            <label style="font-size: 11px; font-weight: bold; display: block; margin-bottom: 5px;">INPUT SCANNER:</label>
+            <input type="text" id="pokeInput" placeholder="Ej: Pikachu">
+            <button onclick="buscar()" style="width: 100%;">EJECUTAR SCAN</button>
+          </div>
+        </div>
+        
+        <p style="font-size: 11px; margin-top: auto; color: #333;">© 1996 Kanto Soft S.A.</p>
+      </div>
+
+      <!-- ESCENA DE LA CARTA -->
+      <div class="scene">
+        <div class="card" id="card" onclick="toggleFlip()">
+          
+          <div class="card-face card-front" id="cardFront">
+            <div class="inner-card">
+              <div class="card-header">
+                <span id="pName">Esperando...</span>
+                <span class="hp"><small>HP</small> <span id="pHP">00</span></span>
+              </div>
+              <div class="image-box">
+                <img id="pImg" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png" style="opacity:0.2">
+              </div>
+              <div class="attacks" id="pAttacks">
+                <div class="attack-row"><span><b>*</b> Scan System</span><span>??</span></div>
+              </div>
+              <div style="font-size: 8px; text-align: right; border-top: 1px solid #333; padding-top: 5px;">
+                Illus. Melany Caicedo ©1996
+              </div>
+            </div>
+          </div>
+
+          <div class="card-face card-back">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg" alt="Back">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="taskbar">
+      <button style="padding: 2px 10px; margin-right: 10px; font-weight: bold;">Inicio</button>
+      <span id="clock" style="margin-left: auto; border: 1px inset #fff; padding: 2px 10px; background: #c0c0c0;">12:00 PM</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
